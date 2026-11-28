@@ -1,0 +1,20 @@
+==============================================
+ System Report
+ Name: Ronak  Roll No: 2601730450
+ Date: Sat Nov 28 11:47:09 UTC 2026
+==============================================
+
+--- CPU ---
+CPU(s):                                  24
+Model name:                              Intel(R) Core(TM) i7-14650HX
+
+--- Memory ---
+Total: 7.6Gi  Used: 624Mi
+
+--- Top 3 Processes by CPU ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root          87  0.0  0.1  34972 12252 ?        Ss   09:34   0:02 /usr/lib/systemd/systemd-udevd
+root        2915  0.0  0.1 1792300 15540 ?       Ssl  11:38   0:00 /usr/libexec/wsl-pro-service
+root        1934  0.0  0.0   3892  1568 ?        S    11:00   0:00 /init
+
+Report generated successfully.
