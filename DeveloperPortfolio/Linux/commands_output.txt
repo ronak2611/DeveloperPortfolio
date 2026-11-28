@@ -1,0 +1,56 @@
+=== ls -la ~ ===
+total 68
+drwxr-x--- 9 RkLOQ RkLOQ 4096 Nov 28 11:08 .
+drwxr-xr-x 3 root  root  4096 Nov  3 15:11 ..
+-rw------- 1 RkLOQ RkLOQ 3347 Nov 28 07:17 .bash_history
+-rw-r--r-- 1 RkLOQ RkLOQ  220 Nov  3 15:11 .bash_logout
+-rw-r--r-- 1 RkLOQ RkLOQ 3771 Nov  3 15:11 .bashrc
+drwxr-x--- 4 RkLOQ RkLOQ 4096 Nov  3 15:12 .cache
+drwxr-x--- 4 RkLOQ RkLOQ 4096 Nov 21 16:50 .config
+drwxr-xr-x 7 RkLOQ RkLOQ 4096 Nov 28 11:07 .git
+-rw-r--r-- 1 RkLOQ RkLOQ  244 Nov 28 11:02 .gitconfig
+drwxr-xr-x 2 RkLOQ RkLOQ 4096 Nov  3 15:12 .landscape
+-rw------- 1 RkLOQ RkLOQ   20 Nov 28 11:08 .lesshst
+drwx------ 3 RkLOQ RkLOQ 4096 Nov 25 14:51 .local
+-rw-r--r-- 1 RkLOQ RkLOQ    0 Nov 28 06:34 .motd_shown
+-rw-r--r-- 1 RkLOQ RkLOQ  807 Nov  3 15:11 .profile
+drwxr-xr-x 8 RkLOQ RkLOQ 4096 Nov 28 11:04 DeveloperPortfolio
+-rw-r--r-- 1 RkLOQ RkLOQ  729 Nov 25 15:12 README.md
+-rw-r--r-- 1 RkLOQ RkLOQ   13 Nov 16 05:56 abc.txt
+drwxr-xr-x 3 RkLOQ RkLOQ 4096 Nov 21 19:00 cse103_lab
+=== ps aux | head -10 ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24572 15596 ?        Ss   09:34   0:00 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  09:34   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   09:34   0:00 init-watcher
+root           7  0.0  0.0   3820  2292 hvc0     Sl+  09:34   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          44  0.0  0.3  58844 24192 ?        S<s  09:34   0:00 /usr/lib/systemd/systemd-journald
+systemd+      76  0.0  0.1  22416 14468 ?        Ss   09:34   0:00 /usr/lib/systemd/systemd-resolved
+root          87  0.0  0.1  34972 12252 ?        Ss   09:34   0:01 /usr/lib/systemd/systemd-udevd
+root         106  0.0  0.0   2888  1948 ?        Ss   09:34   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         107  0.0  0.0   4472  3128 ?        Ss   09:34   0:00 /usr/sbin/cron -f -P
+=== df -h ===
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         475G  127G  349G  27% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.7G  954G   1% /
+none            3.9G   68K  3.9G   1% /mnt/wslg
+none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
+rootfs          3.9G  3.4M  3.8G   1% /init
+none            3.9G  592K  3.9G   1% /run
+none            3.9G     0  3.9G   0% /run/lock
+none            3.9G     0  3.9G   0% /run/shm
+none            3.9G   80K  3.9G   1% /mnt/wslg/versions.txt
+none            3.9G   80K  3.9G   1% /mnt/wslg/doc
+C:\             475G  127G  349G  27% /mnt/c
+tmpfs           3.9G     0  3.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           780M   12K  780M   1% /run/user/1000
+=== free -h ===
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       617Mi       6.5Gi       4.2Mi       633Mi       7.0Gi
+Swap:          2.0Gi          0B       2.0Gi
