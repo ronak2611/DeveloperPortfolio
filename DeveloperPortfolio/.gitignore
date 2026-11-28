@@ -1,4 +1,4 @@
 _pycache_/
 *.pyc
 .env
-.DS_Store
+.DS_store
